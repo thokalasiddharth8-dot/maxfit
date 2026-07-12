@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Elegant Dark theme colors */
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #141416;
+  --color-zinc-800: #1f1f23;
+  --color-zinc-700: #2a2a30;
+  --color-zinc-600: #44444f;
+  --color-zinc-500: #6c6c7d;
+  --color-zinc-400: #9a9ab0;
+  --color-zinc-300: #cccce0;
+
+  --color-orange-500: #ff5a1f;
+  --color-orange-600: #e04710;
+  --color-orange-400: #ff7d4f;
+  --color-orange-300: #ffa180;
+  --color-orange-900: #381507;
+}
+
+/* Global resets and body styling */
+html, body {
+  background-color: #09090b;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+/* Customized scrollbar design for the fitness experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f23;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5a1f;
+}
+
+/* Premium micro-interactions and custom utility styles */
+button, a {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Custom glow element */
+.orange-glow {
+  box-shadow: 0 0 40px rgba(255, 90, 31, 0.15);
+}
+
+.card-glow:hover {
+  border-color: rgba(255, 90, 31, 0.2);
+  box-shadow: 0 10px 30px -10px rgba(255, 90, 31, 0.05);
+}

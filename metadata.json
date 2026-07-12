@@ -1,0 +1,6 @@
+{
+  "name": "MAXFIT",
+  "description": "AI-powered personal fitness assistant featuring custom workout planners, diet tracking, body analysis, reminders, water loggers, and an AI Fitness Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
